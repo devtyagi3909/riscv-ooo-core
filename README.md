@@ -1,6 +1,6 @@
 <div align="center">
 
-# riscv-ooo-core
+ riscv-ooo-core
 
 **Dual-Issue Out-of-Order Superscalar RV32I Processor**
 
